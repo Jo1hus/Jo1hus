@@ -2,7 +2,7 @@
 
 ![Muhammad Jolhas](assets/header.svg)
 
-[Website](https://jolhas.pages.dev) · [YouTube](https://www.youtube.com/@LearnwithJolhas) · [GitHub](https://github.com/Jo1hus)
+[Website](https://jolhas.pages.dev) · [YouTube](https://www.youtube.com/@LearnwithJolhas)
 
 </div>
 
