@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+<rect width="900" height="210" rx="14" fill="#0d1117"/>
+<rect x="1" y="1" width="898" height="208" rx="14" fill="none" stroke="#30363d"/>
+<circle cx="30" cy="28" r="7" fill="#ff5f56"/><circle cx="54" cy="28" r="7" fill="#ffbd2e"/><circle cx="78" cy="28" r="7" fill="#27c93f"/>
+<text x="100" y="33" font-family="monospace" font-size="14" fill="#8b949e">Jo1hus@github:~$ <tspan fill="#f7df1e">whoami</tspan></text>
+<g font-family="monospace" font-size="16">
+<text x="36" y="78" fill="#f7df1e">role</text><text x="150" y="78" fill="#8b949e">:</text><text x="175" y="78" fill="#e6edf3">Content Creator &amp; Independent Developer</text>
+<text x="36" y="108" fill="#f7df1e">focus</text><text x="150" y="108" fill="#8b949e">:</text><text x="175" y="108" fill="#e6edf3">Bangla tech explainers, 3D Islamic history, AI tools</text>
+<text x="36" y="138" fill="#f7df1e">location</text><text x="150" y="138" fill="#8b949e">:</text><text x="175" y="138" fill="#e6edf3">Bangladesh (UTC+6)</text>
+<text x="36" y="168" fill="#f7df1e">goal</text><text x="150" y="168" fill="#8b949e">:</text><text x="175" y="168" fill="#e6edf3">one public repo every week, building in public</text>
+</g>
+</svg>
